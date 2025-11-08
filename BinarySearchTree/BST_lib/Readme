@@ -1,0 +1,15 @@
+Library
+step 1:
+$ gcc -c ./lib/bst.c 
+-c  : 編譯但不連結(Do Not Link)。這個選項告訴GCC，只需將原始碼文件編譯成機器碼，但不要進行最終的連結步驟來生成可執行檔。
+step 2:
+$ ar rcs ./lib/libmybst.a ./lib/bst.o
+ar  : Archiver（封存器）。這是Linux用來創建和管理封存檔案（即靜態函式庫）的工具。
+rcs : 操作選項：
+ • r (Replace)：將新檔案stack.o插入或替換到函式庫中。
+ • c (Create)：如果函式庫不存在，則創建它。
+ • s (Symbol)：創建函式庫的符號表（Index），以加速連結器的查找過程。
+step 3: 
+$ gcc main.c -Llib -lmybst -o main.out
+-Llib   : 指定庫文件的搜索路徑為lib目錄。
+-lmybst : 指定要鏈接的庫名為libmybst.a。    

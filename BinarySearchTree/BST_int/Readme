@@ -1,0 +1,2 @@
+gcc main.c ./lib/bst.c -o main
+./main

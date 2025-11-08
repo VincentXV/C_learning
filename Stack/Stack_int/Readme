@@ -1,0 +1,2 @@
+compiler:  $gcc main.c stack.c -o stack_test
+exe     :  $./stack_test

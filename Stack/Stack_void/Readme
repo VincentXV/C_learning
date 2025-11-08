@@ -1,0 +1,22 @@
+test.c
+compiler:  $gcc test.c stack.c -o test.out
+exe     :  $./test.out
+
+test2.c
+compiler:  $gcc test2.c stack.c -o test2.out
+exe     :  $./test2.out
+
+compareTest.c
+compiler:  $gcc compareTest.c stack.c -o compare.out
+exe     :  $./compare.test
+
+Library
+step 1:
+$ gcc -c stack.c
+step 2:
+$ ar rcs libmylib.a stack.o
+step 3: 
+$ mkdir lib
+$ mv libmylib.a lib
+step 4: 
+$ gcc test1.c -Llib -lmylib

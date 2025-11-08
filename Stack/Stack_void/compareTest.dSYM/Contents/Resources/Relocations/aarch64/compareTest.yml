@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/lizhenyu/Coding/C_test/Stack_void/compareTest'
+relocations:     []
+...
